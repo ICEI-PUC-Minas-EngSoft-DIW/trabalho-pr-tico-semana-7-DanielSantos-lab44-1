@@ -4,12 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome:Daniel Santos
+- Matricula: 917996
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+[]()
 
 
 
