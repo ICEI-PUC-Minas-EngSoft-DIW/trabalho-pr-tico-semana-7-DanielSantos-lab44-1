@@ -9,7 +9,7 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Print do console do navegador
 
-[Print Navegadpr](img/printJS.PNG)
+[Print Navegadpr](img/printJS.PNG)  
 
 
 
